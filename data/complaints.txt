@@ -1,0 +1,3 @@
+CMP-20260721001934-172|8323|wifi not working|Internet connection is unavailable in Block A.|TECHNICAL|HIGH|RESOLVED|2026-07-21T00:19:34.891121500|2026-07-21T00:23:37.072661900|Administrator|Router configuration updated successfully.
+CMP-20260721193816-128|8746|wifi not working |Internet is unavailable in Block A.|TECHNICAL|HIGH|RESOLVED|2026-07-21T19:38:16.126395600|2026-07-21T20:36:10.309292700|Administrator|Router restarted and network configuration updated. Internet restored successfully.
+CMP-20260721195227-929|8746|wifi not working|Internet is unavailable in Block A.|TECHNICAL|HIGH|OPEN|2026-07-21T19:52:27.790879200|2026-07-21T19:52:27.790879200|Not Assigned|Pending

@@ -1,0 +1,3 @@
+1000|Administrator|admin@gmail.com|admin123|ADMIN
+8323|rehaan |reh@gmail.com|a1a2a3|USER
+8746|Aman|Aman@gmail.com|a1a2a3|USER
